@@ -155,7 +155,7 @@ export function DirectionSelector({
               <p>{content.social.description}</p>
               <a
                 className={styles.cardCta}
-                href="https://social.unda.ai/"
+                href="https://social.unda.pro/"
                 onClick={() => trackHomeEvent("home_social_operator_click")}
               >
                 <CtaLabel text={content.social.cta} />
