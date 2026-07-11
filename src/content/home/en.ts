@@ -69,7 +69,17 @@ export const en: HomeContent = {
       description:
         "Built around the work your business repeats, delays or still handles manually.",
       cta: "Tell us what should keep moving →",
-      steps: ["Your workflow", "Context + rules", "Custom Operator", "Action across your systems"],
+      useCaseIntro: "If your work includes daily, repetitive tasks, you probably need a Custom Operator. Examples:",
+      useCaseExamples: [
+        "HR screening agent",
+        "Clinic patient communication agent",
+        "Legal document assistant",
+        "Restaurant operations agent",
+        "Real estate sales assistant",
+        "Internal knowledge base agent",
+        "Customer support agent",
+        "Procurement / inventory assistant",
+      ],
     },
     social: {
       title: "Social Operator",

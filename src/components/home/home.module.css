@@ -1046,6 +1046,49 @@
   line-height: 1.2;
 }
 
+.useCasePanel {
+  min-height: 280px;
+  padding: clamp(22px, 3vw, 32px);
+  border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+  transition: border-color 240ms ease;
+}
+
+.operatorCard:hover .useCasePanel {
+  border-color: color-mix(in srgb, currentColor 38%, transparent);
+}
+
+.useCaseIntro {
+  margin: 0;
+  font-size: clamp(1rem, 1.25vw, 1.15rem);
+  line-height: 1.5;
+}
+
+.useCaseChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.useCaseChip {
+  padding: 9px 13px;
+  border: 1px solid color-mix(in srgb, currentColor 30%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 5%, transparent);
+  font-size: 0.78rem;
+  font-weight: 560;
+  line-height: 1.2;
+  transition: border-color 240ms ease, background-color 240ms ease;
+}
+
+.operatorCard:hover .useCaseChip {
+  border-color: color-mix(in srgb, currentColor 55%, transparent);
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+
 .siteFooter {
   padding: clamp(86px, 12vh, 142px) var(--page-gutter-desktop) 28px;
   background: var(--color-dark);

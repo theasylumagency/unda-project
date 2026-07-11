@@ -44,7 +44,7 @@ function CtaLabel({ text }: { text: string }) {
   );
 }
 
-function MiniFlow({ steps, tone }: { steps: readonly string[]; tone: "custom" | "social" | "finance" }) {
+function MiniFlow({ steps, tone }: { steps: readonly string[]; tone: "social" | "finance" }) {
   const points = steps.map((_, index) => stepPoint(index, steps.length));
   const linePath = points.map((p, i) => `${i === 0 ? "M" : "L"} ${p.x} ${p.y}`).join(" ");
 
@@ -92,6 +92,24 @@ function MiniFlow({ steps, tone }: { steps: readonly string[]; tone: "custom" | 
   );
 }
 
+// Custom Operator isn't one repeatable process like Social/Finance, so a
+// step diagram doesn't fit it well — concrete examples let a visitor
+// recognize their own situation faster than an abstract flow would.
+function UseCasePanel({ intro, examples }: { intro: string; examples: readonly string[] }) {
+  return (
+    <div className={styles.useCasePanel}>
+      <p className={styles.useCaseIntro}>{intro}</p>
+      <div className={styles.useCaseChips}>
+        {examples.map((example) => (
+          <span className={styles.useCaseChip} key={example}>
+            {example}
+          </span>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export function DirectionSelector({
   content,
   contactContent,
@@ -125,7 +143,7 @@ export function DirectionSelector({
                 <CtaLabel text={content.custom.cta} />
               </button>
             </div>
-            <MiniFlow steps={content.custom.steps} tone="custom" />
+            <UseCasePanel intro={content.custom.useCaseIntro} examples={content.custom.useCaseExamples} />
           </div>
         </article>
 

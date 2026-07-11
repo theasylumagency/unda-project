@@ -51,7 +51,8 @@ export type HomeContent = {
       title: string;
       description: string;
       cta: string;
-      steps: [string, string, string, string];
+      useCaseIntro: string;
+      useCaseExamples: string[];
     };
     social: {
       title: string;

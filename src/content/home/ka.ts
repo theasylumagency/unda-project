@@ -68,7 +68,17 @@ export const ka: HomeContent = {
       description:
         "თქვენი ბიზნესის განმეორებად, დაგვიანებულ ან ჯერ კიდევ ხელით შესრულებულ სამუშაოებზე მორგებული ოპერატორი.",
       cta: "მოგვიყევით, რა უნდა მუშაობდეს უწყვეტად →",
-      steps: ["თქვენი პროცესი", "კონტექსტი + წესები", "Custom Operator", "მოქმედება თქვენს სისტემებში"],
+      useCaseIntro: "თუ თქვენს საქმიანობაში გვხვდება ყოველდღიური და განმეორებადი ამოცანები — ალბათ სწორედ Custom Operator გჭირდებათ. მაგალითები:",
+      useCaseExamples: [
+        "HR screening agent",
+        "Clinic patient communication agent",
+        "Legal document assistant",
+        "Restaurant operations agent",
+        "Real estate sales assistant",
+        "Internal knowledge base agent",
+        "Customer support agent",
+        "Procurement / inventory assistant",
+      ],
     },
     social: {
       title: "Social Operator",
