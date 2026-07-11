@@ -1,0 +1,122 @@
+import type { HomeContent } from "./types";
+
+export const en: HomeContent = {
+  localeName: "English",
+  metadata: {
+    title: "unda.ai — AI Operators for Recurring Work",
+    description:
+      "Ready-made and tailored AI operators that manage recurring work across the tools your business already uses.",
+  },
+  navigation: {
+    operators: "Operators",
+    platform: "Platform",
+    custom: "Custom",
+    asylum: "The Asylum ↗",
+    login: "Login",
+    menu: "Menu",
+    close: "Close menu",
+  },
+  opening: {
+    functionalAnchor:
+      "unda.ai builds ready-made and tailored AI operators that handle recurring work across the tools your business already uses.",
+    doctrineLineOne: "They don’t wait for instructions.",
+    doctrineLineTwo: "They simply keep your world moving.",
+    exampleLabel: "Example operator activity",
+    trigger: "MON 09:00 · AUTOMATIC",
+    event: "Weekly planning started",
+    operator: "Social Operator",
+    operatorMode: "Plan · Create · Review · Publish · Learn",
+    controlLabel: "Human approval when needed",
+    toolsLabel: "Works across your existing tools",
+    toolsDescription: "Connected channels and business context",
+    tools: ["Facebook", "Instagram", "Google", "LinkedIn"],
+    modelsLabel: "Routes each task to the right AI",
+    modelsDescription: "One operator, multiple specialist models",
+    models: ["ChatGPT", "Claude", "Gemini", "ElevenLabs"],
+    primaryOutcome: "Content calendar prepared",
+    secondaryOutcomes: ["Posts ready for review", "Publishing queue updated"],
+    scrollLabel: "Follow the workflow ↓",
+    exampleLabelLink: "(Social Media Operator)",
+  },
+  difference: {
+    eyebrow: "How the system behaves",
+    title: "Operators, not assistants.",
+    explanation:
+      "Assistants help when asked. Operators understand the context, act across systems and continue the work.",
+    proofLineOne: "An assistant can create a post.",
+    proofLineTwo: "An operator can run the weekly cycle.",
+    assistantLabel: "Assistant",
+    assistantSteps: ["Request", "Response", "Ready for the next request"],
+    operatorLabel: "Operator",
+    operatorSteps: [
+      "Scheduled trigger",
+      "Context",
+      "Decision",
+      "Action",
+      "Review when needed",
+      "Result",
+      "Memory",
+      "Next cycle",
+    ],
+    review: "Review when needed",
+    coreDifference: "The assistant completes a response. The operator maintains a process.",
+  },
+  directions: {
+    eyebrow: "Three directions",
+    title: "Choose what should keep moving.",
+    custom: {
+      title: "Custom Operator",
+      description:
+        "Built around the work your business repeats, delays or still handles manually.",
+      cta: "Tell us what should keep moving →",
+      steps: ["Your workflow", "Context + rules", "Custom Operator", "Action across your systems"],
+    },
+    social: {
+      title: "Social Operator",
+      description:
+        "Plans, prepares, reviews and publishes your social content as an ongoing weekly operation.",
+      cta: "Explore Social Operator →",
+      steps: ["Plan", "Draft", "Review", "Publish", "Learn"],
+    },
+    finance: {
+      title: "Finance Operator",
+      description:
+        "Keeps financial documents, recurring tasks and operational records organized and moving.",
+      development: "In development",
+      discussCta: "Discuss a finance workflow →",
+      exploreCta: "Explore Finance Operator →",
+      steps: ["Documents", "Recurring tasks", "Records", "Next cycle"],
+    },
+  },
+  contact: {
+    titleCustom: "What should keep moving?",
+    titleFinance: "Tell us about the finance workflow.",
+    intro:
+      "What recurring work takes too much time, gets delayed or still depends on manual follow-up?",
+    name: "Name",
+    email: "Email",
+    company: "Company or project",
+    workflow: "What work should the Operator handle?",
+    tools: "Current tools",
+    toolsOptional: "Optional",
+    consent: "I agree that unda.ai may use this information to respond to my inquiry.",
+    submit: "Send inquiry",
+    submitting: "Sending…",
+    close: "Close",
+    success: "Received. We’ll review the workflow and get back to you.",
+    validationError: "Please check the required fields and try again.",
+    serverError: "The inquiry could not be sent. Please try again later.",
+  },
+  footer: {
+    credential: "Created at The Asylum.",
+    supporting:
+      "Your refuge in the digital world.",
+    asylum: "Visit The Asylum ↗",
+    contact: "Contact",
+    privacy: "Privacy",
+    security: "Security",
+    terms: "Terms",
+    linkedin: "LinkedIn",
+    rights: "All rights reserved.",
+  },
+};
