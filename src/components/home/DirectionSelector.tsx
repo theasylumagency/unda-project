@@ -5,6 +5,7 @@ import type { HomeContent } from "@/content/home";
 import type { FinanceOperatorStatus } from "@/lib/config";
 import { trackHomeEvent } from "@/lib/analytics";
 import type { Locale } from "@/lib/i18n";
+import { socialOperatorUrl } from "@/lib/config";
 import { ContactDialog } from "./ContactDialog";
 import styles from "./home.module.css";
 
@@ -155,7 +156,7 @@ export function DirectionSelector({
               <p>{content.social.description}</p>
               <a
                 className={styles.cardCta}
-                href="https://social.unda.pro/"
+                href={socialOperatorUrl}
                 onClick={() => trackHomeEvent("home_social_operator_click")}
               >
                 <CtaLabel text={content.social.cta} />

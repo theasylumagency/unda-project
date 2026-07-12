@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { getBrandConfig, getSiteUrl } from "@/brand/brand-config";
 import { HomePage } from "@/components/home/HomePage";
 import { getHomeContent } from "@/content/home";
-import { financeOperatorStatus, financeOperatorUrl, loginUrl } from "@/lib/config";
+import { financeOperatorStatus, financeOperatorUrl, loginUrl, asylumAgencyUrl } from "@/lib/config";
 import { isLocale } from "@/lib/i18n";
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
@@ -21,7 +21,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     parentOrganization: {
       "@type": "Organization",
       name: "The Asylum",
-      url: "https://theasylum.agency/",
+      url: asylumAgencyUrl,
     },
   };
 

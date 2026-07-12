@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import type { HomeContent } from "@/content/home";
 import { trackHomeEvent } from "@/lib/analytics";
 import type { Locale } from "@/lib/i18n";
+import { asylumAgencyUrl } from "@/lib/config";
 import styles from "./home.module.css";
 
 type SiteHeaderProps = {
@@ -39,7 +40,7 @@ export function SiteHeader({ content, locale, loginUrl }: SiteHeaderProps) {
           <a href="#platform">{content.platform}</a>
           <a href="#custom">{content.custom}</a>
           <a
-            href="https://theasylum.agency/"
+            href={asylumAgencyUrl}
             target="_blank"
             rel="noreferrer"
             onClick={() => trackHomeEvent("home_asylum_click")}
@@ -78,7 +79,7 @@ export function SiteHeader({ content, locale, loginUrl }: SiteHeaderProps) {
         <a href="#directions" onClick={closeMenu}>{content.operators}</a>
         <a href="#platform" onClick={closeMenu}>{content.platform}</a>
         <a href="#custom" onClick={closeMenu}>{content.custom}</a>
-        <a href="https://theasylum.agency/" target="_blank" rel="noreferrer" onClick={closeMenu}>
+        <a href={asylumAgencyUrl} target="_blank" rel="noreferrer" onClick={closeMenu}>
           {content.asylum}
         </a>
         <a href={loginUrl} onClick={closeMenu}>{content.login}</a>
