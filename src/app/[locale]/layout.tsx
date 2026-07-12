@@ -3,10 +3,11 @@ import { notFound } from "next/navigation";
 import { createBrandMetadata, viewport } from "@/brand/metadata";
 import { getHomeContent } from "@/content/home";
 import { isLocale, locales } from "@/lib/i18n";
+import { MetaPixel } from "@/components/analytics/meta-pixel";
 import "../globals.css";
 
 export { viewport };
-
+const pixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID ?? "";
 const sans = Noto_Sans_Georgian({
   variable: "--font-sans",
   subsets: ["georgian", "latin"],
@@ -53,7 +54,13 @@ export default async function LocaleLayout({
 
   return (
     <html lang={locale} className={`${sans.variable} ${mono.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <MetaPixel
+          pixelId={pixelId}
+          enabled={true}
+        />
+      </body>
     </html>
   );
 }
