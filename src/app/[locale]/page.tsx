@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { getBrandConfig, getSiteUrl } from "@/brand/brand-config";
 import { HomePage } from "@/components/home/HomePage";
 import { getHomeContent } from "@/content/home";
 import { financeOperatorStatus, financeOperatorUrl, loginUrl } from "@/lib/config";
@@ -9,12 +10,13 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   if (!isLocale(locale)) notFound();
 
   const content = getHomeContent(locale);
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://unda.ai";
+  const brand = getBrandConfig();
+  const siteUrl = getSiteUrl();
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "unda.ai",
-    url: `${siteUrl}/${locale}`,
+    name: brand.siteName,
+    url: new URL(`/${locale}`, siteUrl).toString(),
     description: content.metadata.description,
     parentOrganization: {
       "@type": "Organization",
