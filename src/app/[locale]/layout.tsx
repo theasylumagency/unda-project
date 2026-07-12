@@ -2,6 +2,7 @@ import { Geist_Mono, Noto_Sans_Georgian } from "next/font/google";
 import { notFound } from "next/navigation";
 import { createBrandMetadata, viewport } from "@/brand/metadata";
 import { getHomeContent } from "@/content/home";
+import { Suspense } from "react";
 import { isLocale, locales } from "@/lib/i18n";
 import { MetaPixel } from "@/components/analytics/meta-pixel";
 import "../globals.css";
@@ -56,10 +57,12 @@ export default async function LocaleLayout({
     <html lang={locale} className={`${sans.variable} ${mono.variable}`}>
       <body>
         {children}
-        <MetaPixel
-          pixelId={pixelId}
-          enabled={true}
-        />
+        <Suspense fallback={null}>
+          <MetaPixel
+            pixelId={pixelId}
+            enabled={true}
+          />
+        </Suspense>
       </body>
     </html>
   );
