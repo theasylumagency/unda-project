@@ -1,16 +1,16 @@
-# unda.ai Visual Assets — Codex Implementation Brief v1
+# unda.pro Visual Assets — Codex Implementation Brief v1
 
 **Status:** Approved for implementation  
 **Scope:** Favicon, app icons, Open Graph images, social assets, metadata, manifest, and reusable product-brand configuration  
 **Target:** Next.js App Router  
 **Primary brand mark:** Editorial Beam  
-**Default product:** `unda.ai` / Core Platform
+**Default product:** `unda.pro` / Core Platform
 
 ---
 
 ## 1. Objective
 
-Integrate the approved unda.ai visual asset system into the production Next.js application without changing the approved logo geometry or visual direction.
+Integrate the approved unda.pro visual asset system into the production Next.js application without changing the approved logo geometry or visual direction.
 
 The implementation must provide:
 
@@ -20,11 +20,11 @@ The implementation must provide:
 4. typed metadata configuration;
 5. PWA manifest support;
 6. product-aware branding for:
-   - `unda.ai`
-   - `social.unda.ai`
-   - `finance.unda.ai`
+   - `unda.pro`
+   - `social.unda.pro`
+   - `finance.unda.pro`
    - Custom AI Operators;
-7. a clean asset structure that can be reused by future unda.ai products.
+7. a clean asset structure that can be reused by future unda.pro products.
 
 This task is integration and infrastructure work. It is **not** a logo-redesign task.
 
@@ -88,7 +88,7 @@ Preferred environment variables:
 
 ```env
 NEXT_PUBLIC_UNDA_PRODUCT=core
-NEXT_PUBLIC_SITE_URL=https://unda.ai
+NEXT_PUBLIC_SITE_URL=https://unda.pro
 ```
 
 Allowed values:
@@ -100,21 +100,21 @@ type UndaProduct = "core" | "social" | "finance" | "custom"
 Examples:
 
 ```env
-# unda.ai
+# unda.pro
 NEXT_PUBLIC_UNDA_PRODUCT=core
-NEXT_PUBLIC_SITE_URL=https://unda.ai
+NEXT_PUBLIC_SITE_URL=https://unda.pro
 ```
 
 ```env
-# social.unda.ai
+# social.unda.pro
 NEXT_PUBLIC_UNDA_PRODUCT=social
-NEXT_PUBLIC_SITE_URL=https://social.unda.ai
+NEXT_PUBLIC_SITE_URL=https://social.unda.pro
 ```
 
 ```env
-# finance.unda.ai
+# finance.unda.pro
 NEXT_PUBLIC_UNDA_PRODUCT=finance
-NEXT_PUBLIC_SITE_URL=https://finance.unda.ai
+NEXT_PUBLIC_SITE_URL=https://finance.unda.pro
 ```
 
 This keeps metadata static, predictable, cacheable, and deployment-specific.
@@ -219,61 +219,61 @@ export type BrandConfig = {
 export const BRAND_CONFIG: Record<UndaProduct, BrandConfig> = {
   core: {
     key: "core",
-    domain: "unda.ai",
-    siteName: "unda.ai",
-    title: "unda.ai — AI Operator Platform",
+    domain: "unda.pro",
+    siteName: "unda.pro",
+    title: "unda.pro — AI Operator Platform",
     description:
       "AI operators built to organize recurring work and reduce constant manual attention.",
     eyebrow: "AI Operator Platform",
     accent: "#D8D8D3",
     defaultOgImage: "/brand/og/og-unda-default.png",
-    ogAlt: "unda.ai — AI Operator Platform",
-    manifestName: "unda.ai",
+    ogAlt: "unda.pro — AI Operator Platform",
+    manifestName: "unda.pro",
     manifestShortName: "unda",
   },
 
   social: {
     key: "social",
-    domain: "social.unda.ai",
-    siteName: "social.unda.ai",
-    title: "social.unda.ai — Your Social Media Operator",
+    domain: "social.unda.pro",
+    siteName: "social.unda.pro",
+    title: "social.unda.pro — Your Social Media Operator",
     description:
       "From Brand Brain to content, review, scheduling, and direct publishing.",
     eyebrow: "Social Operator",
     accent: "#FF2D7A",
     defaultOgImage: "/brand/og/og-social-default.png",
-    ogAlt: "social.unda.ai — Your social media operator",
-    manifestName: "social.unda.ai",
+    ogAlt: "social.unda.pro — Your social media operator",
+    manifestName: "social.unda.pro",
     manifestShortName: "unda social",
   },
 
   finance: {
     key: "finance",
-    domain: "finance.unda.ai",
-    siteName: "finance.unda.ai",
-    title: "finance.unda.ai — Finance Operator",
+    domain: "finance.unda.pro",
+    siteName: "finance.unda.pro",
+    title: "finance.unda.pro — Finance Operator",
     description:
       "Finance operations that remain continuously organized, visible, and under control.",
     eyebrow: "Finance Operator",
     accent: "#00D1A1",
     defaultOgImage: "/brand/og/og-finance-default.png",
-    ogAlt: "finance.unda.ai — Finance operations, continuously organized",
-    manifestName: "finance.unda.ai",
+    ogAlt: "finance.unda.pro — Finance operations, continuously organized",
+    manifestName: "finance.unda.pro",
     manifestShortName: "unda finance",
   },
 
   custom: {
     key: "custom",
-    domain: "unda.ai",
-    siteName: "unda.ai",
-    title: "Custom AI Operators — unda.ai",
+    domain: "unda.pro",
+    siteName: "unda.pro",
+    title: "Custom AI Operators — unda.pro",
     description:
       "Purpose-built AI operators designed around unique business processes and workflows.",
     eyebrow: "Custom AI Operators",
     accent: "#7A5CFF",
     defaultOgImage: "/brand/og/og-custom-default.png",
-    ogAlt: "unda.ai — Custom AI Operators",
-    manifestName: "unda.ai",
+    ogAlt: "unda.pro — Custom AI Operators",
+    manifestName: "unda.pro",
     manifestShortName: "unda",
   },
 }
@@ -616,7 +616,7 @@ Recommended shape:
 ```tsx
 import { createOgImage } from "@/brand/og/create-og-image"
 
-export const alt = "unda.ai case study"
+export const alt = "unda.pro case study"
 export const size = {
   width: 1200,
   height: 630,
@@ -694,7 +694,7 @@ Do not:
 - read `headers()` in every metadata function;
 - make all pages dynamic solely to detect a hostname;
 - maintain four unrelated metadata implementations;
-- hard-code `unda.ai` URLs inside reusable product components;
+- hard-code `unda.pro` URLs inside reusable product components;
 - infer product identity from browser-side JavaScript.
 
 ---
@@ -724,7 +724,7 @@ For header/navigation UI, use the SVG logo or the appropriate compact icon inste
 1. Every OG image must have meaningful alt text.
 2. UI logo images must have:
    - meaningful alt text when the brand name is not also visible;
-   - empty `alt=""` when they are purely decorative beside visible `unda.ai` text.
+   - empty `alt=""` when they are purely decorative beside visible `unda.pro` text.
 3. Do not encode essential information only through accent color.
 4. Keep contrast high.
 5. Do not animate favicon or metadata assets.

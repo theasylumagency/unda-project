@@ -31,8 +31,8 @@ export function SiteHeader({ content, locale, loginUrl }: SiteHeaderProps) {
   return (
     <header className={styles.siteHeader}>
       <div className={styles.headerInner}>
-        <a className={styles.wordmark} href={`/${locale}`} aria-label="unda.ai home">
-          unda<span>.</span>ai
+        <a className={styles.wordmark} href={`/${locale}`} aria-label="unda.pro home">
+          unda<span>.</span>pro
         </a>
 
         <nav className={styles.desktopNav} aria-label="Primary navigation">

@@ -35,7 +35,7 @@ test("syncs selected product OG images, alt text, favicon, and app icons", async
   assert.equal(await readFile(join(root, "src/app/[locale]/twitter-image.png"), "utf8"), "social-og");
   assert.match(
     await readFile(join(root, "src/app/[locale]/opengraph-image.alt.txt"), "utf8"),
-    /social\.unda\.ai/,
+    /social\.unda\.pro/,
   );
   assert.ok((await stat(join(root, "src/app/favicon.ico"))).isFile());
   assert.ok((await stat(join(root, "src/app/icon.png"))).isFile());

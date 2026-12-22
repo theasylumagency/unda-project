@@ -16,7 +16,7 @@ export function SiteFooter({ content, locale }: { content: HomeContent["footer"]
         </a>
       </div>
       <div className={styles.footerBottom}>
-        <span>unda.ai © {new Date().getFullYear()} · {content.rights}</span>
+        <span>unda.pro © {new Date().getFullYear()} · {content.rights}</span>
         <nav aria-label="Footer navigation">
           <a href={contactEmailUrl}>{content.contact}</a>
           <a href={`/${locale}/privacy`}>{content.privacy}</a>

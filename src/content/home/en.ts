@@ -3,7 +3,7 @@ import type { HomeContent } from "./types";
 export const en: HomeContent = {
   localeName: "English",
   metadata: {
-    title: "unda.ai — AI Operators for Recurring Work",
+    title: "unda.pro — AI Operators for Recurring Work",
     description:
       "Ready-made and tailored AI operators that manage recurring work across the tools your business already uses.",
   },
@@ -18,7 +18,7 @@ export const en: HomeContent = {
   },
   opening: {
     functionalAnchor:
-      "unda.ai builds ready-made and tailored AI operators that handle recurring work across the tools your business already uses.",
+      "unda.pro builds ready-made and tailored AI operators that handle recurring work across the tools your business already uses.",
     doctrineLineOne: "They don’t wait for instructions.",
     doctrineLineTwo: "They simply keep your world moving.",
     exampleLabel: "Example operator activity",
@@ -109,7 +109,7 @@ export const en: HomeContent = {
     workflow: "What work should the Operator handle?",
     tools: "Current tools",
     toolsOptional: "Optional",
-    consent: "I agree that unda.ai may use this information to respond to my inquiry.",
+    consent: "I agree that unda.pro may use this information to respond to my inquiry.",
     submit: "Send inquiry",
     submitting: "Sending…",
     close: "Close",

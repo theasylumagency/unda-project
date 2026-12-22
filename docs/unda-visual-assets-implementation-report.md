@@ -1,4 +1,4 @@
-# unda.ai Visual Assets Implementation Report
+# unda.pro Visual Assets Implementation Report
 
 ## Changed files
 
@@ -23,10 +23,10 @@
 - `npm.cmd test`
 - `npm.cmd run typecheck`
 - `npm.cmd run lint`
-- `NEXT_PUBLIC_UNDA_PRODUCT=core NEXT_PUBLIC_SITE_URL=https://unda.ai npm.cmd run build`
-- `NEXT_PUBLIC_UNDA_PRODUCT=social NEXT_PUBLIC_SITE_URL=https://social.unda.ai npm.cmd run build`
-- `NEXT_PUBLIC_UNDA_PRODUCT=finance NEXT_PUBLIC_SITE_URL=https://finance.unda.ai npm.cmd run build`
-- `NEXT_PUBLIC_UNDA_PRODUCT=custom NEXT_PUBLIC_SITE_URL=https://unda.ai npm.cmd run build`
+- `NEXT_PUBLIC_UNDA_PRODUCT=core NEXT_PUBLIC_SITE_URL=https://unda.pro npm.cmd run build`
+- `NEXT_PUBLIC_UNDA_PRODUCT=social NEXT_PUBLIC_SITE_URL=https://social.unda.pro npm.cmd run build`
+- `NEXT_PUBLIC_UNDA_PRODUCT=finance NEXT_PUBLIC_SITE_URL=https://finance.unda.pro npm.cmd run build`
+- `NEXT_PUBLIC_UNDA_PRODUCT=custom NEXT_PUBLIC_SITE_URL=https://unda.pro npm.cmd run build`
 
 ## Verification results
 

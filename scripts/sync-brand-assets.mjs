@@ -5,19 +5,19 @@ import { fileURLToPath } from "node:url";
 const products = {
   core: {
     ogFile: "og-unda-default.png",
-    ogAlt: "unda.ai — AI Operator Platform",
+    ogAlt: "unda.pro — AI Operator Platform",
   },
   social: {
     ogFile: "og-social-default.png",
-    ogAlt: "social.unda.ai — Your social media operator",
+    ogAlt: "social.unda.pro — Your social media operator",
   },
   finance: {
     ogFile: "og-finance-default.png",
-    ogAlt: "finance.unda.ai — Finance operations, continuously organized",
+    ogAlt: "finance.unda.pro — Finance operations, continuously organized",
   },
   custom: {
     ogFile: "og-custom-default.png",
-    ogAlt: "unda.ai — Custom AI Operators",
+    ogAlt: "unda.pro — Custom AI Operators",
   },
 };
 

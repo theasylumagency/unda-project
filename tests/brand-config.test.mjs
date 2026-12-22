@@ -14,7 +14,7 @@ test("selects a configured product", () => {
   const brand = getBrandConfig({ NEXT_PUBLIC_UNDA_PRODUCT: "finance" });
 
   assert.equal(brand.key, "finance");
-  assert.equal(brand.domain, "finance.unda.ai");
+  assert.equal(brand.domain, "finance.unda.pro");
 });
 
 test("rejects unsupported products", () => {
@@ -40,7 +40,7 @@ test("rejects invalid site URLs", () => {
 
 test("accepts absolute http and https site URLs", () => {
   assert.equal(
-    getSiteUrl({ NEXT_PUBLIC_SITE_URL: "https://social.unda.ai" }).origin,
-    "https://social.unda.ai",
+    getSiteUrl({ NEXT_PUBLIC_SITE_URL: "https://social.unda.pro" }).origin,
+    "https://social.unda.pro",
   );
 });

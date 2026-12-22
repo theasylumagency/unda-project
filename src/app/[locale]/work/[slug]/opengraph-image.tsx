@@ -3,7 +3,7 @@ import { isLocale } from "@/lib/i18n";
 import { createOgImage } from "@/brand/og/create-og-image";
 import { OG_SIZE } from "@/brand/og/og-types";
 
-export const alt = "unda.ai case study";
+export const alt = "unda.pro case study";
 export const size = OG_SIZE;
 export const contentType = "image/png";
 export const runtime = "nodejs";
@@ -34,7 +34,7 @@ export default async function Image({
 
     return createOgImage({
       eyebrow: "Case Study",
-      title: "unda.ai",
+      title: "unda.pro",
       subtitle: "AI operators built to keep recurring work moving.",
       product: "core",
     });

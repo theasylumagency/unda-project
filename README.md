@@ -1,6 +1,6 @@
-# unda.ai homepage
+# unda.pro homepage
 
-Bilingual (`/en`, `/ka`) homepage for unda.ai, implemented with Next.js 16 App Router, React 19, TypeScript, GSAP, and responsive SVG-based workflow diagrams.
+Bilingual (`/en`, `/ka`) homepage for unda.pro, implemented with Next.js 16 App Router, React 19, TypeScript, GSAP, and responsive SVG-based workflow diagrams.
 
 ## Local development
 
@@ -17,10 +17,10 @@ Open [http://localhost:3000](http://localhost:3000). The root route chooses a lo
 | --- | --- | --- |
 | `CONTACT_WEBHOOK_URL` | Production contact flow | Server-side destination for validated inquiry submissions. |
 | `CONTACT_WEBHOOK_BEARER_TOKEN` | No | Bearer token sent to the contact webhook. |
-| `NEXT_PUBLIC_SITE_URL` | No | Canonical site origin; defaults to `https://unda.ai`. |
-| `NEXT_PUBLIC_LOGIN_URL` | No | Login destination; defaults to `https://app.unda.ai/`. |
+| `NEXT_PUBLIC_SITE_URL` | No | Canonical site origin; defaults to `https://unda.pro`. |
+| `NEXT_PUBLIC_LOGIN_URL` | No | Login destination; defaults to `https://app.unda.pro/`. |
 | `NEXT_PUBLIC_FINANCE_OPERATOR_STATUS` | No | Set to `available` to enable the Finance product link; otherwise it remains `development`. |
-| `NEXT_PUBLIC_FINANCE_OPERATOR_URL` | No | Finance product destination; defaults to `https://finance.unda.ai/`. |
+| `NEXT_PUBLIC_FINANCE_OPERATOR_URL` | No | Finance product destination; defaults to `https://finance.unda.pro/`. |
 
 When `CONTACT_WEBHOOK_URL` is not configured, the inquiry form intentionally returns a service error instead of claiming that a message was delivered.
 

@@ -88,7 +88,7 @@ export async function POST(request: Request) {
           ? { Authorization: `Bearer ${process.env.CONTACT_WEBHOOK_BEARER_TOKEN}` }
           : {}),
       },
-      body: JSON.stringify({ ...payload, source: "unda.ai homepage", submittedAt: new Date().toISOString() }),
+      body: JSON.stringify({ ...payload, source: "unda.pro homepage", submittedAt: new Date().toISOString() }),
       signal: AbortSignal.timeout(8000),
     });
 

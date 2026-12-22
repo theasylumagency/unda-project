@@ -68,14 +68,14 @@ function removeUndefined<T extends Record<string, unknown>>(
 
 function sanitizeEventSourceUrl(value: string): string {
     const fallbackUrl =
-        process.env.NEXT_PUBLIC_APP_URL ?? "https://unda.ai";
+        process.env.NEXT_PUBLIC_APP_URL ?? "https://unda.pro";
 
     try {
         const url = new URL(value);
         const allowedHosts = new Set([
-            "unda.ai",
-            "www.unda.ai",
-            "app.unda.ai",
+            "unda.pro",
+            "www.unda.pro",
+            "app.unda.pro",
         ]);
 
         if (!allowedHosts.has(url.hostname)) {
